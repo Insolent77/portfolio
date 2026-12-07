@@ -107,6 +107,7 @@
     radial-gradient(circle at 78% 35%,rgba(244,183,24,.12),transparent 30%),
     linear-gradient(145deg,#11171b,#06090b 70%);
 }
+.project-preview--auto img.project-preview__frame { height: auto; aspect-ratio: 16 / 9; }
 .auto-ui { background:#080c0f; color:#f7f8f8; }
 .auto-ui::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(0,0,0,.16),transparent 52%,rgba(244,183,24,.05)); pointer-events:none; }
 .auto-ui__top { position:absolute; left:0; right:0; top:0; height:34px; display:flex; align-items:center; gap:13px; padding:0 12px; border-bottom:1px solid rgba(255,255,255,.07); background:rgba(5,8,10,.88); z-index:4; }

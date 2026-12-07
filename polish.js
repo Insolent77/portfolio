@@ -103,12 +103,7 @@
     autoCard.innerHTML = `
       <a data-stat="auto" class="project__cover" href="https://insolent77.github.io/artemiy-site/" target="_blank" rel="noreferrer" aria-label="Открыть проект Автосервис">
         <div class="preview project-preview project-preview--auto" aria-hidden="true">
-          <div class="project-preview__frame auto-ui">
-            <div class="auto-ui__top"><span class="auto-ui__logo">АВТОСЕРВИС</span><i></i><i></i><i></i></div>
-            <div class="auto-ui__copy"><small>РЕМОНТ АВТОМОБИЛЕЙ</small><strong>РЕМОНТ КУЗОВЩИНЫ</strong><strong class="auto-ui__accent">ГАЗЕЛЕЙ И ЛЕГКОВЫХ</strong><p></p><p></p></div>
-            <div class="auto-ui__garage"><span class="auto-ui__car auto-ui__car--one"></span><span class="auto-ui__car auto-ui__car--two"></span><div class="auto-ui__lights"></div></div>
-            <div class="auto-ui__services"><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          </div>
+          <img class="project-preview__frame" src="assets/auto-workshop.jpg" width="1280" height="720" loading="lazy" alt="">
         </div><span class="project__arrow">↗</span>
       </a>
       <div class="project__copy"><p class="project__meta"><span>05 / BUSINESS LANDING</span><span data-extra-i18n="autoType">Сайт для бизнеса</span></p><h3 data-extra-i18n="autoTitle">Сайт автосервиса</h3><p data-extra-i18n="autoDescription">Сайт автосервиса в Саратове. Собрал на одной странице услуги, контакты и карту, чтобы человек мог быстро узнать, с чем здесь помогут, позвонить и найти дорогу. Удобно открыть с телефона, когда помощь нужна прямо сейчас.</p><div class="project__results"><span data-extra-i18n="autoResultOne">Услуги и контакты на одной странице</span><span data-extra-i18n="autoResultTwo">Можно сразу позвонить или открыть карту</span></div><ul aria-label="Технологии"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul></div>`;
