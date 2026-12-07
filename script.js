@@ -405,7 +405,8 @@ function scrollToSection(target, behavior = 'smooth') {
   stopWheelScroll();
   const containerTop = scrollContainer.getBoundingClientRect().top;
   const targetTop = target.getBoundingClientRect().top;
-  const top = scrollContainer.scrollTop + targetTop - containerTop;
+  const scale = scrollContainer.getBoundingClientRect().height / scrollContainer.offsetHeight;
+  const top = scrollContainer.scrollTop + (targetTop - containerTop) / scale;
   scrollContainer.scrollTo({ top, behavior: behavior === 'auto' ? 'instant' : behavior });
 }
 

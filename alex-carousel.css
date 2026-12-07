@@ -37,7 +37,7 @@
 .alex-static-actions a:hover { background: var(--accent); color: #fff; }
 .alex-static-actions a.secondary:hover { background: var(--glass-soft); border-color: var(--accent); color: var(--glass-text); }
 .alex-static-gallery { min-width: 0; display: grid; grid-template-rows: minmax(0, 1fr) 44px auto; gap: 12px; }
-.alex-static-stage { position: relative; min-height: 430px; container-type: size; perspective: 1200px; isolation: isolate; }
+.alex-static-stage { position: relative; height: clamp(430px, 42cqw, 510px); container-type: size; perspective: 1200px; isolation: isolate; }
 .alex-static-stage button { position: absolute; top: 50%; left: 50%; width: min(60cqw, calc(100cqh * var(--shot-ratio))); height: auto; aspect-ratio: var(--shot-ratio); padding: 0; overflow: hidden; border: 0; border-radius: 12px; background: #fff; box-shadow: 0 22px 35px #0005; cursor: pointer; transition: transform .5s ease, width .5s ease, opacity .5s ease; }
 .alex-static-stage img { display: block; width: 100%; height: 100%; object-fit: contain; background: #fff; }
 .alex-static-stage .is-center { z-index: 3; transform: translate(-50%, -50%); opacity: 1; }
@@ -58,7 +58,7 @@
 @container (max-width: 850px) {
   .project--alex-static { grid-template-columns: minmax(230px, 34%) minmax(0, 1fr); gap: 18px; padding: 22px; }
   .alex-static-actions { grid-template-columns: 1fr; }
-  .alex-static-stage { min-height: 380px; }
+  .alex-static-stage { height: 380px; }
   .alex-static-thumbs { width: 100%; }
 }
 @container (max-width: 650px) {
