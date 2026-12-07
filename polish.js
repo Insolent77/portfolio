@@ -19,6 +19,7 @@
       autoResultOne: 'Услуги и контакты на одной странице',
       autoResultTwo: 'Можно сразу позвонить или открыть карту',
       enotType: 'Сайт для блога',
+      enotCategory: 'Ремонт своими руками',
       enotPreviewTitle: 'Обновляю дом своими руками',
       enotPreviewCta: 'Смотреть переделки',
       enotPreviewBadge: 'После переделки',
@@ -50,6 +51,7 @@
       autoResultOne: 'Services and contact details on one page',
       autoResultTwo: 'Call the shop or open the map directly',
       enotType: 'Blog website',
+      enotCategory: 'DIY renovation',
       enotPreviewTitle: 'DIY home makeovers',
       enotPreviewCta: 'Explore makeovers',
       enotPreviewBadge: 'After renovation',
@@ -119,9 +121,9 @@
       <a data-stat="enot" class="project__cover" href="https://insolent77.github.io/enot_delaet_remont/" target="_blank" rel="noreferrer" aria-label="Енот делает ремонт">
         <div class="preview project-preview project-preview--enot" aria-hidden="true">
           <div class="project-preview__frame enot-ui">
-            <div class="enot-ui__bar"><b>Енот делает ремонт</b><span>DIY / HOME</span></div>
+            <div class="enot-ui__bar"><b>Енот делает ремонт</b></div>
             <div class="enot-ui__body">
-              <div class="enot-ui__copy"><small>HOME MAKEOVER</small><strong data-extra-i18n="enotPreviewTitle">Обновляю дом своими руками</strong><div class="enot-ui__lines"><i></i><i></i></div><span class="enot-ui__cta" data-extra-i18n="enotPreviewCta">Смотреть переделки</span></div>
+              <div class="enot-ui__copy"><small data-extra-i18n="enotCategory">Ремонт своими руками</small><strong data-extra-i18n="enotPreviewTitle">Обновляю дом своими руками</strong><div class="enot-ui__lines"><i></i><i></i></div><span class="enot-ui__cta" data-extra-i18n="enotPreviewCta">Смотреть переделки</span></div>
               <div class="enot-ui__photo"><img src="assets/enot-bath.webp" alt="" loading="lazy"><span data-extra-i18n="enotPreviewBadge">После переделки</span></div>
             </div>
           </div>

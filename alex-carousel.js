@@ -47,9 +47,9 @@
   card.className = 'project reveal is-visible project--alex-static';
 
   const shots = [
-    { label: 'Главная страница', src: 'assets/alex-home-updated.png', ratio: 4 / 3 },
-    { label: 'Админка — расписание', src: 'assets/alex-schedule-updated.png', ratio: 3 / 4 },
-    { label: 'Кабинет ученика — домашние задания', src: 'assets/alex-student-ivan.png', ratio: 1906 / 825 }
+    { label: 'Главная страница', englishLabel: 'Home page', src: 'assets/alex-home-updated.png', ratio: 4 / 3 },
+    { label: 'Админка — расписание', englishLabel: 'Admin panel schedule', src: 'assets/alex-schedule-updated.png', ratio: 3 / 4 },
+    { label: 'Кабинет ученика — домашние задания', englishLabel: 'Student portal homework', src: 'assets/alex-student-ivan.png', ratio: 1906 / 825 }
   ];
 
   const copy = {
@@ -109,5 +109,24 @@
   const render=()=>{slides.forEach((slide,i)=>{slide.classList.remove('is-left','is-center','is-right');const p=(i-current+slides.length)%slides.length;slide.classList.add(p===0?'is-center':p===1?'is-right':'is-left')});dots.forEach((d,i)=>d.classList.toggle('is-active',i===current));thumbs.forEach((t,i)=>t.classList.toggle('is-active',i===current))};
   const go=(i)=>{current=(i+slides.length)%slides.length;render();clearInterval(timer);timer=setInterval(()=>{current=(current+1)%slides.length;render()},5000)};
   card.querySelector('[data-prev]').addEventListener('click',()=>go(current-1));card.querySelector('[data-next]').addEventListener('click',()=>go(current+1));dots.forEach((d,i)=>d.addEventListener('click',()=>go(i)));thumbs.forEach((t,i)=>t.addEventListener('click',()=>go(i)));slides.forEach((s,i)=>s.addEventListener('click',()=>go(i)));
-  const applyCopy=()=>{const t=copy[document.documentElement.lang==='en'?'en':'ru'];card.querySelectorAll('[data-alex-copy]').forEach(n=>n.textContent=t[n.dataset.alexCopy] || '')};applyCopy();new MutationObserver(applyCopy).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});render();timer=setInterval(()=>{current=(current+1)%slides.length;render()},5000);
+  const applyCopy = () => {
+    const english = document.documentElement.lang === 'en';
+    const t = copy[english ? 'en' : 'ru'];
+    card.querySelectorAll('[data-alex-copy]').forEach(node => {
+      node.textContent = t[node.dataset.alexCopy];
+    });
+    card.querySelector('[data-prev]').ariaLabel = english ? 'Previous screenshot' : 'Предыдущий скриншот';
+    card.querySelector('[data-next]').ariaLabel = english ? 'Next screenshot' : 'Следующий скриншот';
+    slides.forEach((slide, i) => {
+      const label = english ? shots[i].englishLabel : shots[i].label;
+      slide.ariaLabel = label;
+      slide.querySelector('img').alt = label;
+      thumbs[i].ariaLabel = label;
+      dots[i].ariaLabel = (english ? 'Screenshot ' : 'Скриншот ') + (i + 1);
+    });
+  };
+  applyCopy();
+  new MutationObserver(applyCopy).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  render();
+  timer = setInterval(() => { current = (current + 1) % slides.length; render(); }, 5000);
 })();
