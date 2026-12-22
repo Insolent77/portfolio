@@ -18,15 +18,11 @@
       autoDescription: 'Сайт автосервиса в Саратове. Собрал на одной странице услуги, контакты и карту, чтобы человек мог быстро узнать, с чем здесь помогут, позвонить и найти дорогу. Удобно открыть с телефона, когда помощь нужна прямо сейчас.',
       autoResultOne: 'Услуги и контакты на одной странице',
       autoResultTwo: 'Можно сразу позвонить или открыть карту',
-      enotType: 'Сайт для блога',
-      enotCategory: 'Ремонт своими руками',
-      enotPreviewTitle: 'Обновляю дом своими руками',
-      enotPreviewCta: 'Смотреть переделки',
-      enotPreviewBadge: 'После переделки',
-      enotTitle: 'Енот делает ремонт',
-      enotDescription: 'Сайт проекта о ремонте и домашних переделках своими руками. Собрал примеры работ, сравнение «до и после», этапы переделок и ответы на частые вопросы, чтобы посетитель мог познакомиться с блогом и обсудить свою идею.',
-      enotResultOne: 'Переделки с наглядным сравнением до и после',
-      enotResultTwo: 'Адаптивный сайт с переходом в блог и контакты',
+      hranitelType: 'Интерактивная книга',
+      hranitelTitle: 'Новогоднее чудо',
+      hranitelDescription: 'Новогоднюю сказку можно листать как иллюстрированную книгу, читать сплошным текстом или слушать в озвучке.',
+      hranitelResultOne: 'Трёхмерная книга с перелистыванием страниц',
+      hranitelResultTwo: 'Текстовая версия и аудиозапись',
       futureResultOne: 'Помогу разобраться, какой сайт вам нужен',
       futureResultTwo: 'Объясню, как всё устроено и как этим пользоваться',
       trustTitle: 'Есть задача, но нет тз — это нормально',
@@ -50,15 +46,11 @@
       autoDescription: 'A website for a car repair shop in Saratov. Services, contact details and a map are on one page, so visitors can see what the shop repairs, call and find their way there. Easy to open on a phone when help is needed.',
       autoResultOne: 'Services and contact details on one page',
       autoResultTwo: 'Call the shop or open the map directly',
-      enotType: 'Blog website',
-      enotCategory: 'DIY renovation',
-      enotPreviewTitle: 'DIY home makeovers',
-      enotPreviewCta: 'Explore makeovers',
-      enotPreviewBadge: 'After renovation',
-      enotTitle: 'Enot Delaet Remont — DIY home renovation',
-      enotDescription: 'A website for a DIY home renovation project. It brings together completed makeovers, before-and-after comparisons, the renovation process and frequently asked questions, so visitors can explore the blog and discuss their own ideas.',
-      enotResultOne: 'Makeovers with clear before-and-after comparisons',
-      enotResultTwo: 'Responsive website linking to the blog and contacts',
+      hranitelType: 'Interactive book',
+      hranitelTitle: 'A New Year’s Miracle',
+      hranitelDescription: 'Explore a New Year’s fairy tale by turning the pages of an illustrated book, scrolling through the text or listening to the narration.',
+      hranitelResultOne: '3D book with animated page turns',
+      hranitelResultTwo: 'Text view and audio narration',
       futureResultOne: 'I’ll help you work out what kind of website you need',
       futureResultTwo: 'I’ll explain how it works and how to use it',
       trustTitle: 'It’s okay to have a task without a written brief',
@@ -69,7 +61,7 @@
   const projectList = document.querySelector('.project-list');
   let lomonosovCard = projectList?.querySelector('[data-project-lomonosov]');
   let autoCard = projectList?.querySelector('[data-project-auto]');
-  let enotCard = projectList?.querySelector('[data-project-enot]');
+  let hranitelCard = projectList?.querySelector('[data-project-hranitel]');
 
   if (projectList && !lomonosovCard) {
     const futureCard = [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
@@ -112,25 +104,28 @@
     if (futureCard) projectList.insertBefore(autoCard, futureCard); else projectList.appendChild(autoCard);
   }
 
-  if (projectList && !enotCard) {
+  if (projectList && !hranitelCard) {
     const futureCard = [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
-    enotCard = document.createElement('article');
-    enotCard.className = 'project reveal';
-    enotCard.dataset.projectEnot = '';
-    enotCard.innerHTML = `
-      <a data-stat="enot" class="project__cover" href="https://insolent77.github.io/enot_delaet_remont/" target="_blank" rel="noreferrer" aria-label="Енот делает ремонт">
-        <div class="preview project-preview project-preview--enot" aria-hidden="true">
-          <div class="project-preview__frame enot-ui">
-            <div class="enot-ui__bar"><b>Енот делает ремонт</b></div>
-            <div class="enot-ui__body">
-              <div class="enot-ui__copy"><small data-extra-i18n="enotCategory">Ремонт своими руками</small><strong data-extra-i18n="enotPreviewTitle">Обновляю дом своими руками</strong><div class="enot-ui__lines"><i></i><i></i></div><span class="enot-ui__cta" data-extra-i18n="enotPreviewCta">Смотреть переделки</span></div>
-              <div class="enot-ui__photo"><img src="assets/enot-bath.webp" alt="" loading="lazy"><span data-extra-i18n="enotPreviewBadge">После переделки</span></div>
-            </div>
+    hranitelCard = document.createElement('article');
+    hranitelCard.className = 'project reveal';
+    hranitelCard.dataset.projectHranitel = '';
+    hranitelCard.innerHTML = `
+      <a data-stat="hranitel" class="project__cover" href="https://insolent77.github.io/hranitel/" target="_blank" rel="noreferrer" aria-labelledby="hranitel-title">
+        <div class="preview project-preview project-preview--hranitel" aria-hidden="true">
+          <div class="project-preview__frame">
+            <img src="assets/hranitel.webp" alt="" loading="lazy">
+            <strong data-extra-i18n="hranitelTitle"></strong>
           </div>
-        </div><span class="project__arrow">↗</span>
+        </div>
       </a>
-      <div class="project__copy"><p class="project__meta"><span>06 / DIY BLOG</span><span data-extra-i18n="enotType">Сайт для блога</span></p><h3 data-extra-i18n="enotTitle">Енот делает ремонт</h3><p data-extra-i18n="enotDescription">Сайт проекта о ремонте и домашних переделках своими руками. Собрал примеры работ, сравнение «до и после», этапы переделок и ответы на частые вопросы, чтобы посетитель мог познакомиться с блогом и обсудить свою идею.</p><div class="project__results"><span data-extra-i18n="enotResultOne">Переделки с наглядным сравнением до и после</span><span data-extra-i18n="enotResultTwo">Адаптивный сайт с переходом в блог и контакты</span></div><ul aria-label="Технологии"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul></div>`;
-    if (futureCard) projectList.insertBefore(enotCard, futureCard); else projectList.appendChild(enotCard);
+      <div class="project__copy">
+        <p class="project__meta"><span>06 / STORYBOOK</span><span data-extra-i18n="hranitelType"></span></p>
+        <h3 id="hranitel-title" data-extra-i18n="hranitelTitle"></h3>
+        <p data-extra-i18n="hranitelDescription"></p>
+        <div class="project__results"><span data-extra-i18n="hranitelResultOne"></span><span data-extra-i18n="hranitelResultTwo"></span></div>
+        <ul aria-label="Технологии"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Three.js</li></ul>
+      </div>`;
+    if (futureCard) projectList.insertBefore(hranitelCard, futureCard); else projectList.appendChild(hranitelCard);
   }
 
   const futureCard = projectList && [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
@@ -177,7 +172,7 @@
   scrollContainer?.addEventListener('scroll', hideHint, { passive: true });
   hideHint();
 
-  const addedProjects = [lomonosovCard, autoCard, enotCard].filter(Boolean);
+  const addedProjects = [lomonosovCard, autoCard, hranitelCard].filter(Boolean);
   addedProjects.forEach((addedProject) => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       addedProject.classList.add('is-visible');

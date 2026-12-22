@@ -82,7 +82,7 @@ insert into portfolio_private.controls (id,label) values
   ('footer-top', 'Подвал · Наверх'),
   ('lomonosov', 'Проект · Мой Ломоносов'),
   ('auto', 'Проект · Автосервис'),
-  ('enot', 'Проект · Енот делает ремонт'),
+  ('hranitel', 'Проект · Новогоднее чудо'),
   ('slide-0', 'Alex Educator · Слайд 1'),
   ('slide-1', 'Alex Educator · Слайд 2'),
   ('slide-2', 'Alex Educator · Слайд 3'),
