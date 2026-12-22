@@ -6,8 +6,6 @@
       alexResultTwo: 'Полный цикл разработки',
       textMateResultOne: 'Исправляет ошибки, переводит и сокращает текст',
       textMateResultTwo: 'Не нужно копировать текст в другой сервис',
-      gitResultOne: 'Показывает изменения в порядке их появления',
-      gitResultTwo: 'Помогает проследить разные направления работы',
       lomonosovType: 'Мобильное приложение',
       lomonosovTitle: 'Мой Ломоносов — всё для учёбы',
       autoTitle: 'Сайт автосервиса',
@@ -34,8 +32,6 @@
       alexResultTwo: 'Full-cycle development',
       textMateResultOne: 'Corrects, translates and shortens text',
       textMateResultTwo: 'No need to copy text into another service',
-      gitResultOne: 'See changes in the order they happened',
-      gitResultTwo: 'Follow different lines of work',
       lomonosovType: 'Mobile application',
       lomonosovTitle: 'My Lomonosov — school in one app',
       autoTitle: 'A website for a car repair shop',
@@ -85,7 +81,7 @@
           </div>
         </div><span class="project__arrow">↗</span>
       </a>
-      <div class="project__copy"><p class="project__meta"><span>04 / EDTECH APP</span><span data-extra-i18n="lomonosovType">Мобильное приложение</span></p><h3 data-extra-i18n="lomonosovTitle">Мой Ломоносов — всё для учёбы</h3><p data-extra-i18n="lomonosovDescription">Приложение «Мой Ломоносов» для учеников, родителей и преподавателей. Здесь можно посмотреть расписание, найти домашнее задание, написать в чат и узнать, как идут дела с учёбой. Всё собрано в одном месте, чтобы нужное было под рукой.</p><div class="project__results"><span data-extra-i18n="lomonosovResultOne">Расписание и домашние задания под рукой</span><span data-extra-i18n="lomonosovResultTwo">Можно общаться и следить за успехами в учёбе</span></div><ul aria-label="Технологии"><li>Expo</li><li>React Native</li><li>API</li><li>UX/UI</li></ul></div>`;
+      <div class="project__copy"><p class="project__meta"><span>03 / EDTECH APP</span><span data-extra-i18n="lomonosovType">Мобильное приложение</span></p><h3 data-extra-i18n="lomonosovTitle">Мой Ломоносов — всё для учёбы</h3><p data-extra-i18n="lomonosovDescription">Приложение «Мой Ломоносов» для учеников, родителей и преподавателей. Здесь можно посмотреть расписание, найти домашнее задание, написать в чат и узнать, как идут дела с учёбой. Всё собрано в одном месте, чтобы нужное было под рукой.</p><div class="project__results"><span data-extra-i18n="lomonosovResultOne">Расписание и домашние задания под рукой</span><span data-extra-i18n="lomonosovResultTwo">Можно общаться и следить за успехами в учёбе</span></div><ul aria-label="Технологии"><li>Expo</li><li>React Native</li><li>API</li><li>UX/UI</li></ul></div>`;
     if (futureCard) projectList.insertBefore(lomonosovCard, futureCard); else projectList.appendChild(lomonosovCard);
   }
 
@@ -100,7 +96,7 @@
           <img class="project-preview__frame" src="assets/auto-workshop.jpg" width="1280" height="720" loading="lazy" alt="">
         </div><span class="project__arrow">↗</span>
       </a>
-      <div class="project__copy"><p class="project__meta"><span>05 / BUSINESS LANDING</span><span data-extra-i18n="autoType">Сайт для бизнеса</span></p><h3 data-extra-i18n="autoTitle">Сайт автосервиса</h3><p data-extra-i18n="autoDescription">Сайт автосервиса в Саратове. Собрал на одной странице услуги, контакты и карту, чтобы человек мог быстро узнать, с чем здесь помогут, позвонить и найти дорогу. Удобно открыть с телефона, когда помощь нужна прямо сейчас.</p><div class="project__results"><span data-extra-i18n="autoResultOne">Услуги и контакты на одной странице</span><span data-extra-i18n="autoResultTwo">Можно сразу позвонить или открыть карту</span></div><ul aria-label="Технологии"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul></div>`;
+      <div class="project__copy"><p class="project__meta"><span>04 / BUSINESS LANDING</span><span data-extra-i18n="autoType">Сайт для бизнеса</span></p><h3 data-extra-i18n="autoTitle">Сайт автосервиса</h3><p data-extra-i18n="autoDescription">Сайт автосервиса в Саратове. Собрал на одной странице услуги, контакты и карту, чтобы человек мог быстро узнать, с чем здесь помогут, позвонить и найти дорогу. Удобно открыть с телефона, когда помощь нужна прямо сейчас.</p><div class="project__results"><span data-extra-i18n="autoResultOne">Услуги и контакты на одной странице</span><span data-extra-i18n="autoResultTwo">Можно сразу позвонить или открыть карту</span></div><ul aria-label="Технологии"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li></ul></div>`;
     if (futureCard) projectList.insertBefore(autoCard, futureCard); else projectList.appendChild(autoCard);
   }
 
@@ -119,7 +115,7 @@
         </div>
       </a>
       <div class="project__copy">
-        <p class="project__meta"><span>06 / STORYBOOK</span><span data-extra-i18n="hranitelType"></span></p>
+        <p class="project__meta"><span>05 / STORYBOOK</span><span data-extra-i18n="hranitelType"></span></p>
         <h3 id="hranitel-title" data-extra-i18n="hranitelTitle"></h3>
         <p data-extra-i18n="hranitelDescription"></p>
         <div class="project__results"><span data-extra-i18n="hranitelResultOne"></span><span data-extra-i18n="hranitelResultTwo"></span></div>
@@ -130,7 +126,7 @@
 
   const futureCard = projectList && [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
   const futureMeta = futureCard?.querySelector('.project__meta span:first-child');
-  if (futureMeta) futureMeta.textContent = '07 / YOUR PROJECT';
+  if (futureMeta) futureMeta.textContent = '06 / YOUR PROJECT';
 
   const updateExtraCopy = () => {
     const lang = document.documentElement.lang === 'en' ? 'en' : 'ru';

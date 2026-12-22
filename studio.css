@@ -127,7 +127,6 @@ body[data-glass='porcelain'] .project__copy li { font-size: 9px; padding: 5px 10
 body[data-glass='porcelain'] .project__arrow { width: 40px; height: 40px; border-radius: 14px; border-color: #fff; color: #075bff; background: #ffffffeb; font-size: 20px; }
 body[data-glass='porcelain'] .project__cover:hover .project__arrow { background: #075bff; color: #fff; }
 body[data-glass='porcelain'] .project-preview--textmate { background: linear-gradient(145deg, #e1ebff, #c7dcff); }
-body[data-glass='porcelain'] .project-preview--git { background: linear-gradient(145deg, #e7ecf6, #d7e0ed); }
 body[data-glass='porcelain'] .project-preview--auto { background: linear-gradient(145deg, #fff0d4, #e9dbc6); }
 body[data-glass='porcelain'] .project-preview--future { background: radial-gradient(ellipse at 80% 20%, #c3d9ff, transparent 75%), #eaf2ff; }
 body[data-glass='porcelain'] .future-ui { background: #ffffffb3; border: 1px solid #fff; box-shadow: 0 20px 35px #4871b522; }

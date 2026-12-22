@@ -50,9 +50,6 @@
 .textmate-ui__body i:first-child { background:var(--accent); color:#fff; }
 .textmate-ui__body .textmate-ui__result { background:rgba(145,173,122,.12); border:1px solid rgba(145,173,122,.28); color:#e8f0e2; }
 
-.project-preview--git { background:#20211e; }
-.project-preview--git .git-ui { width:min(88%,430px); height:205px; transform:rotate(-.65deg); border-radius:13px; }
-.project:hover .project-preview--git .git-ui { transform:rotate(0) translateY(-2px); }
 
 .project-preview--lomonosov {
   background:
@@ -156,14 +153,14 @@
 
 @media (max-width: 1000px) {
   .project-preview { padding:22px !important; }
-  .project-preview__frame, .project-preview--git .git-ui { width:92%; }
+  .project-preview__frame { width:92%; }
 }
 
 @media (max-width: 760px) {
   .appearance-wrap .appearance { left:0; flex-wrap:wrap; width:min(330px,calc(100vw - 42px)); }
   .appearance-toggle { min-height:30px; padding-inline:9px; font-size:7px; }
   .project-preview { padding:18px !important; }
-  .project-preview__frame, .project-preview--git .git-ui { width:94%; height:190px; }
+  .project-preview__frame { width:94%; height:190px; }
   .project__results { margin-top:14px; }
   .project__results span { font-size:9px; }
   .trust-line { margin-bottom:30px; padding:15px 16px; }
