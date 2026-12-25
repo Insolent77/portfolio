@@ -21,6 +21,11 @@
       hranitelDescription: 'Новогоднюю сказку можно листать как иллюстрированную книгу, читать сплошным текстом или слушать в озвучке.',
       hranitelResultOne: 'Трёхмерная книга с перелистыванием страниц',
       hranitelResultTwo: 'Текстовая версия и аудиозапись',
+      pechkaType: 'Демонстрационный проект',
+      pechkaTitle: 'Печка — сайт кафе с доставкой',
+      pechkaDescription: 'Адаптивный сайт кафе с меню, фотографиями блюд, поиском, корзиной и оформлением заказа. Проект показывает, как гости могут заказывать онлайн, а сотрудники — принимать заказы и менять их статусы.',
+      pechkaResultOne: 'Каталог, корзина и личный кабинет гостя',
+      pechkaResultTwo: 'Панель сотрудников и тестовый сценарий заказа',
       futureResultOne: 'Помогу разобраться, какой сайт вам нужен',
       futureResultTwo: 'Объясню, как всё устроено и как этим пользоваться',
       trustTitle: 'Есть задача, но нет тз — это нормально',
@@ -47,6 +52,11 @@
       hranitelDescription: 'Explore a New Year’s fairy tale by turning the pages of an illustrated book, scrolling through the text or listening to the narration.',
       hranitelResultOne: '3D book with animated page turns',
       hranitelResultTwo: 'Text view and audio narration',
+      pechkaType: 'Demo project',
+      pechkaTitle: 'Pechka — café and delivery website',
+      pechkaDescription: 'A responsive café website with a menu, food photos, search, cart and checkout. The demo shows how guests can order online and how staff can accept orders and update their status.',
+      pechkaResultOne: 'Menu, cart and guest account',
+      pechkaResultTwo: 'Staff dashboard and demo checkout flow',
       futureResultOne: 'I’ll help you work out what kind of website you need',
       futureResultTwo: 'I’ll explain how it works and how to use it',
       trustTitle: 'It’s okay to have a task without a written brief',
@@ -58,6 +68,7 @@
   let lomonosovCard = projectList?.querySelector('[data-project-lomonosov]');
   let autoCard = projectList?.querySelector('[data-project-auto]');
   let hranitelCard = projectList?.querySelector('[data-project-hranitel]');
+  let pechkaCard = projectList?.querySelector('[data-project-pechka]');
 
   if (projectList && !lomonosovCard) {
     const futureCard = [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
@@ -124,9 +135,30 @@
     if (futureCard) projectList.insertBefore(hranitelCard, futureCard); else projectList.appendChild(hranitelCard);
   }
 
+  if (projectList && !pechkaCard) {
+    const futureCard = [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
+    pechkaCard = document.createElement('article');
+    pechkaCard.className = 'project reveal';
+    pechkaCard.dataset.projectPechka = '';
+    pechkaCard.innerHTML = `
+      <a data-stat="pechka" class="project__cover" href="https://insolent77.github.io/muka/menu/pizza/" target="_blank" rel="noreferrer" aria-labelledby="pechka-title">
+        <div class="preview project-preview project-preview--pechka" aria-hidden="true">
+          <img class="project-preview__frame" src="assets/pechka-preview.webp" width="1000" height="625" loading="lazy" alt="">
+        </div><span class="project__arrow">↗</span>
+      </a>
+      <div class="project__copy">
+        <p class="project__meta"><span>06 / FOOD DELIVERY</span><span data-extra-i18n="pechkaType"></span></p>
+        <h3 id="pechka-title" data-extra-i18n="pechkaTitle"></h3>
+        <p data-extra-i18n="pechkaDescription"></p>
+        <div class="project__results"><span data-extra-i18n="pechkaResultOne"></span><span data-extra-i18n="pechkaResultTwo"></span></div>
+        <ul aria-label="Технологии"><li>UX/UI</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      </div>`;
+    if (futureCard) projectList.insertBefore(pechkaCard, futureCard); else projectList.appendChild(pechkaCard);
+  }
+
   const futureCard = projectList && [...projectList.querySelectorAll('.project')].find((card) => card.textContent.includes('YOUR PROJECT'));
   const futureMeta = futureCard?.querySelector('.project__meta span:first-child');
-  if (futureMeta) futureMeta.textContent = '06 / YOUR PROJECT';
+  if (futureMeta) futureMeta.textContent = '07 / YOUR PROJECT';
 
   const updateExtraCopy = () => {
     const lang = document.documentElement.lang === 'en' ? 'en' : 'ru';
@@ -168,7 +200,7 @@
   scrollContainer?.addEventListener('scroll', hideHint, { passive: true });
   hideHint();
 
-  const addedProjects = [lomonosovCard, autoCard, hranitelCard].filter(Boolean);
+  const addedProjects = [lomonosovCard, autoCard, hranitelCard, pechkaCard].filter(Boolean);
   addedProjects.forEach((addedProject) => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       addedProject.classList.add('is-visible');
